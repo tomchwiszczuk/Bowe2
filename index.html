@@ -5,14 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#201d5c">
   <meta name="description" content="Bowe Property is an independent estate agency and property valuation practice serving Ballincollig, Bandon and County Cork since 1997.">
-  <title>Bowe Property | A place to belong</title>
+  <title>Bowe Property | Exceptional homes. Local expertise.</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/manrope.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="editorial.css">
-  <link rel="preload" href="assets/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="luxury.css">
   <script defer src="app.js"></script>
-  <script defer src="editorial.js"></script>
 </head>
 <body>
   <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -104,21 +102,15 @@
 
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
-      <div class="shell hero-stage">
-        <div class="colour-composition" aria-hidden="true"><i></i><i></i><i></i></div>
       <div class="hero-media" aria-hidden="true">
         <img class="hero-frame is-current" src="assets/coast.webp" alt="" fetchpriority="high">
         <img class="hero-frame hero-frame-home" src="assets/cork-home.webp" alt="">
         <img class="hero-frame" src="assets/market-town.webp" alt="">
       </div>
-
-      <div class="hero-signature shell">
-        <div class="wordmark" aria-hidden="true"><span>Bowe</span></div>
-        <div class="signature-line"><span>PROPERTY</span><span>INDEPENDENT ESTATE AGENTS &amp; VALUERS</span><span>COUNTY CORK · EST. 1997</span></div>
-      </div>
+      <div class="shell hero-stage">
         <div class="hero-content">
-          <p class="eyebrow hero-label">A place to belong</p>
-          <h1 id="hero-title"><span>Find your</span><span>place <em>in Cork.</em></span></h1>
+          <p class="eyebrow hero-label"><span class="tricolor" aria-hidden="true"><i></i><i></i><i></i></span> Independent estate agents &amp; valuers · Cork</p>
+          <h1 id="hero-title"><span>Exceptional homes.</span><span class="hero-emphasis">A place to call yours.</span></h1>
           <p class="hero-intro">From the city’s doorstep to the coast. Buy, sell, rent or value a home with a team that knows Cork.</p>
           <div class="hero-actions">
             <a class="button button-yellow" href="#your-move">Explore properties <svg><use href="#arrow"/></svg></a>
@@ -128,11 +120,6 @@
         <div class="hero-gallery" role="group" aria-label="Scenes from County Cork">
           <div class="hero-gallery-meta"><svg><use href="#pin"/></svg><span id="scene-caption" aria-live="off">The Cork coast</span><span id="scene-count">01 / 03</span></div>
           <div class="hero-progress" aria-hidden="true"><span></span></div>
-          <div class="scene-numbers" role="group" aria-label="Choose a scene">
-            <button type="button" data-scene-index="0" aria-label="Show the Cork coast" aria-current="true">01</button>
-            <button type="button" data-scene-index="1" aria-label="Show country homes">02</button>
-            <button type="button" data-scene-index="2" aria-label="Show Cork’s market towns">03</button>
-          </div>
           <div class="hero-controls">
             <button type="button" class="scene-prev" aria-label="Previous image"><svg><use href="#arrow"/></svg></button>
             <button type="button" class="scene-next" aria-label="Next image"><svg><use href="#arrow"/></svg></button>
@@ -144,8 +131,8 @@
 
     <section class="shell move-wrap" id="your-move" aria-labelledby="move-title">
       <div class="move-bar">
-        <div class="move-copy"><p class="eyebrow">Your next chapter</p>
-          <h2 id="move-title">Chosen for our service.<br><strong>Recommended</strong><br>for our results.</h2>
+        <div class="move-copy">
+          <h2 id="move-title">Chosen for our service.<br><strong>Recommended for our results.</strong></h2>
         </div>
         <div class="move-options" role="group" aria-label="I’m looking to">
           <button type="button" class="move-choice" data-search-market="sale" aria-controls="property-search" aria-expanded="false"><svg aria-hidden="true"><use href="#home-icon"/></svg><span>Buy</span><svg class="move-arrow" aria-hidden="true"><use href="#chevron"/></svg></button>
@@ -176,6 +163,24 @@
       <a href="#offices"><svg aria-hidden="true"><use href="#pin"/></svg> Ballincollig &amp; Bandon <svg aria-hidden="true"><use href="#diagonal"/></svg></a>
     </div>
 
+    <section class="explore section" id="buy" aria-labelledby="explore-title">
+      <div class="shell">
+        <div class="section-head reveal"><div><p class="eyebrow accent-label">Browse properties</p><h2 id="explore-title">Find your kind of home.</h2></div></div>
+        <div class="explore-grid reveal">
+          <a class="explore-tile explore-main" href="#properties" data-market="sale">
+            <img src="assets/cork-home.webp" alt="" loading="lazy"><div><h3>Homes for sale</h3><span>Find a home in County Cork</span></div><i><svg><use href="#diagonal"/></svg></i>
+          </a>
+          <a class="explore-tile" href="#properties" data-market="sale" data-type="terraced">
+            <img src="assets/cedar-mews.webp" alt="" loading="lazy"><div><h3>New homes</h3><span>Explore Cedar Mews</span></div><i><svg><use href="#diagonal"/></svg></i>
+          </a>
+          <a class="explore-tile" href="#properties" data-market="rent">
+            <img src="assets/interior.webp" alt="" loading="lazy"><div><h3>Homes to rent</h3><span>Find your next rental</span></div><i><svg><use href="#diagonal"/></svg></i>
+          </a>
+          <a class="explore-tile" href="#contact" data-topic="Valuation"><img src="assets/market-town.webp" alt="" loading="lazy"><div><h3>Sell with Bowe</h3><span>A new chapter starts here</span></div><i><svg><use href="#diagonal"/></svg></i></a>
+        </div>
+      </div>
+    </section>
+
     <section class="section shell listings" id="properties" aria-labelledby="properties-title">
       <div class="section-head reveal">
         <div><p class="eyebrow accent-label">On the market</p><h2 id="properties-title">Featured homes.</h2></div>
@@ -190,26 +195,9 @@
       <noscript><p>Featured properties include 51 Old Abbey in Waterfall, 35 Malbay in Ovens, and 12 and 16 Cedar Mews in Bandon.</p></noscript>
     </section>
 
-    <section class="explore section" id="buy" aria-labelledby="explore-title">
-      <div class="shell">
-        <div class="section-head reveal"><div><p class="eyebrow accent-label">Browse properties</p><h2 id="explore-title">What feels like home?</h2></div></div>
-        <div class="explore-grid reveal">
-          <a class="explore-tile explore-main" href="#properties" data-market="sale">
-            <img src="assets/cork-home.webp" alt="" loading="lazy"><div><h3>Homes for sale</h3><span>Find a home in County Cork</span></div><i><svg><use href="#diagonal"/></svg></i>
-          </a>
-          <a class="explore-tile" href="#properties" data-market="sale" data-type="terraced">
-            <img src="assets/cedar-mews.webp" alt="" loading="lazy"><div><h3>New homes</h3><span>Explore Cedar Mews</span></div><i><svg><use href="#diagonal"/></svg></i>
-          </a>
-          <a class="explore-tile" href="#properties" data-market="rent">
-            <img src="assets/interior.webp" alt="" loading="lazy"><div><h3>Homes to rent</h3><span>Find your next rental</span></div><i><svg><use href="#diagonal"/></svg></i>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <div class="brand-ribbon" aria-hidden="true"><div><span>City. Country. Coast.</span><i></i><span>At home with Bowe.</span><i></i><span>City. Country. Coast.</span><i></i><span>At home with Bowe.</span><i></i></div></div>
     <section class="selling section" id="sell" aria-labelledby="selling-title">
       <div class="shell selling-inner reveal">
+        <div class="selling-photo"><img src="assets/interior.webp" alt="A light-filled living space overlooking the Cork countryside" loading="lazy"><span class="eyebrow">A home. A new beginning.</span></div>
         <div><p class="eyebrow accent-label">Selling &amp; letting</p><h2 id="selling-title">What’s your home worth?</h2><p>Start with a valuation from your local team. We’ll talk through your options and what to expect at each step.</p><a class="button button-yellow" href="#contact" data-topic="Valuation">Book a valuation <svg><use href="#diagonal"/></svg></a></div>
         <div class="selling-steps">
           <details name="selling-step" open><summary><span>01</span> Get a valuation <svg><use href="#chevron"/></svg></summary><p>We visit your property and consider its condition, location and comparable local sales.</p></details>
@@ -231,7 +219,7 @@
 
     <section class="about section" id="about" aria-labelledby="about-title">
       <div class="shell">
-        <div class="about-photo"><img src="assets/market-town.webp" alt="A street in a Cork market town" loading="lazy"><span class="eyebrow">Local knowledge. Personal service.</span></div><div class="about-inner reveal">
+        <div class="about-picture"><img src="assets/market-town.webp" alt="Cork town beside the river" loading="lazy"></div><div class="about-inner reveal">
           <div><p class="eyebrow accent-label">Your local team</p><h2 id="about-title">At home in Cork.</h2></div>
           <div><p>Since 1997, our independent team has helped people buy, sell, rent and value homes across County Cork. Find us in Ballincollig and Bandon.</p><a class="text-link" href="#contact">Talk to the team <svg><use href="#arrow"/></svg></a></div>
         </div>
@@ -266,7 +254,7 @@
       <nav aria-label="Service links"><p>Services</p><a href="#sell">Selling your home</a><a href="#contact" data-topic="Valuation">Property valuations</a><a href="#contact" data-topic="Lettings">Lettings</a></nav>
       <nav aria-label="Company links"><p>Bowe Property</p><a href="#about">About us</a><a href="#offices">Our offices</a><a href="#contact" data-topic="Property alerts">Enquire about property alerts</a><button type="button" id="cookie-button">Cookie information</button></nav>
     </div>
-    <div class="footer-signature shell" aria-hidden="true">BOWE<span><i></i><i></i><i></i></span></div><div class="shell footer-bottom"><span>© Bowe Property</span><span>PSRA Licence No. 003569</span><span class="design-credit">Designed &amp; Developed by Matrix Internet</span></div>
+    <div class="shell footer-bottom"><span>© Bowe Property</span><span>PSRA Licence No. 003569</span><span class="design-credit">Designed &amp; Developed by Matrix Internet</span></div>
   </footer>
 
   <dialog id="property-dialog" aria-labelledby="detail-title">
